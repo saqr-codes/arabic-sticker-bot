@@ -1,0 +1,16 @@
+{
+  "name": "arabic-sticker-sound-bot",
+  "version": "1.0.0",
+  "description": "بوت واتساب عربي للملصقات الصوتية والمتحركة وفلاتر الصوت",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^6.7.9",
+    "node-webpmux": "^3.1.7",
+    "pino": "^9.4.0"
+  }
+}
